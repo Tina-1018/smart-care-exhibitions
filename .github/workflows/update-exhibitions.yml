@@ -1,0 +1,68 @@
+name: Update Exhibition Data
+
+on:
+  schedule:
+    # 每週日 02:00 UTC（台灣時間上午 10:00）
+    - cron: "0 2 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install dependencies
+        run: python -m pip install -r requirements.txt
+
+      # 若程式出錯就讓工作流程失敗，不更新成功檢查時間。
+      - name: Check exhibition source websites
+        run: python update_exhibitions.py
+
+      - name: Update last checked timestamp
+        run: |
+          python - <<'PY'
+          import json
+          from datetime import datetime, timezone, timedelta
+          tz = timezone(timedelta(hours=8))
+          now = datetime.now(tz)
+          meta = {
+              "lastUpdated": now.strftime("%Y-%m-%d %H:%M"),
+              "lastUpdatedISO": now.isoformat(),
+              "source": "GitHub Actions",
+              "note": "此時間代表最近一次自動檢查成功，不代表每筆展覽資料均有變動或已重新核實。"
+          }
+          with open("meta.json", "w", encoding="utf-8") as f:
+              json.dump(meta, f, ensure_ascii=False, indent=2)
+              f.write("\\n")
+          PY
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add exhibitions.json update-report.md meta.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: exhibition source check $(date -u +%Y-%m-%d)"
+            git push
+          fi
+
+      - name: Add report to job summary
+        if: always()
+        run: |
+          echo "## 展覽資料自動檢查" >> "$GITHUB_STEP_SUMMARY"
+          if [ -f update-report.md ]; then cat update-report.md >> "$GITHUB_STEP_SUMMARY"; fi
