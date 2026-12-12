@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>全球智慧醫療與長照輔具展覽情報</title>
+  <style>
+    :root {
+      --green: #0d7a6c;
+      --green-dark: #0a5c52;
+      --green-soft: #e8f5f2;
+      --bg: #f3f6f8;
+      --card: #ffffff;
+      --text: #1a2332;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --chip: #f1f5f9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Noto Sans TC", "Microsoft JhengHei", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+    header {
+      background: linear-gradient(135deg, #0d7a6c 0%, #0b6e99 100%);
+      color: #fff;
+      padding: 28px 20px 24px;
+    }
+    .header-inner {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    h1 { font-size: 1.55rem; font-weight: 700; margin-bottom: 6px; }
+    .subtitle { opacity: 0.92; font-size: 0.92rem; }
+    .header-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .badge {
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.28);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.82rem;
+      white-space: nowrap;
+    }
+    .badge a { color: #fff; text-decoration: underline; text-underline-offset: 2px; }
+    main { max-width: 1120px; margin: 0 auto; padding: 20px 16px 40px; }
+    .filters {
+      background: var(--card);
+      border-radius: 16px;
+      padding: 18px 18px 14px;
+      box-shadow: 0 2px 12px rgba(15,23,42,0.05);
+      border: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 20px;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .filter-label { font-size: 0.85rem; color: var(--muted); min-width: 70px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .pill {
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      border-radius: 999px;
+      padding: 6px 14px;
+      font-size: 0.88rem;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+    .pill:hover { border-color: var(--green); color: var(--green); }
+    .pill.active {
+      background: var(--green);
+      border-color: var(--green);
+      color: #fff;
+    }
+    .filter-controls {
+      display: grid;
+      grid-template-columns: 1fr auto auto auto;
+      gap: 10px;
+      align-items: end;
+    }
+    @media (max-width: 800px) {
+      .filter-controls { grid-template-columns: 1fr 1fr; }
+    }
+    label { display: block; font-size: 0.78rem; color: var(--muted); margin-bottom: 4px; }
+    select, input[type="search"] {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.92rem;
+      background: #fff;
+    }
+    .btn-reset {
+      padding: 9px 14px;
+      border: 1px solid var(--border);
+      background: #fff;
+      border-radius: 10px;
+      font-size: 0.88rem;
+      cursor: pointer;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+    .btn-reset:hover { color: var(--green); border-color: var(--green); }
+    .stats-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      margin: 4px 0 16px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+    .stats-bar strong { color: var(--green-dark); }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 16px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      transition: box-shadow 0.15s, transform 0.15s;
+    }
+    .card:hover {
+      box-shadow: 0 6px 20px rgba(15,23,42,0.08);
+      transform: translateY(-1px);
+    }
+    .card-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 6px;
+    }
+    .tag-region-tw { background: #dcfce7; color: #166534; }
+    .tag-region-int { background: #e0e7ff; color: #3730a3; }
+    .tag-old { background: #f1f5f9; color: #475569; }
+    .tag-new { background: #fef3c7; color: #b45309; }
+    .tag-date { background: #f8fafc; color: #64748b; border: 1px solid var(--border); }
+    .card h3 { font-size: 1.05rem; font-weight: 700; line-height: 1.35; }
+    .card h3 a { color: inherit; text-decoration: none; }
+    .card h3 a:hover { color: var(--green); }
+    .loc {
+      font-size: 0.88rem;
+      color: var(--muted);
+      display: flex;
+      align-items: flex-start;
+      gap: 4px;
+    }
+    .cats { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 2px; }
+    .cat {
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--chip);
+      color: #334155;
+    }
+    .cat-輔具 { background: #d1fae5; color: #065f46; }
+    .cat-長照 { background: #ffedd5; color: #9a3412; }
+    .cat-遠距醫療 { background: #e0e7ff; color: #3730a3; }
+    .cat-智慧醫療 { background: #f3e8ff; color: #6b21a8; }
+    .card-btn {
+      margin-top: auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 12px;
+      background: var(--green-soft);
+      color: var(--green-dark);
+      border-radius: 10px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      text-decoration: none;
+      transition: background 0.15s;
+    }
+    .card-btn:hover { background: #cceee6; }
+    .empty {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 48px 16px;
+      color: var(--muted);
+      background: var(--card);
+      border-radius: 14px;
+      border: 1px dashed var(--border);
+    }
+    .loading { text-align: center; padding: 40px; color: var(--muted); }
+    footer {
+      text-align: center;
+      padding: 20px 16px 36px;
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    footer a { color: var(--green); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div>
+        <h1>全球智慧醫療與長照輔具展覽情報</h1>
+        <div class="subtitle">自動彙整國內外最新展會資訊・GitHub Actions 定期檢查更新</div>
+      </div>
+      <div class="header-meta">
+        <span class="badge" id="lastUpdatedBadge">系統最後更新：載入中…</span>
+        <span class="badge"><a href="update-report.md" target="_blank">自動更新報告</a></span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="filters">
+      <div class="filter-row">
+        <span class="filter-label">舉辦地區</span>
+        <div class="pills" id="regionPills">
+          <button type="button" class="pill active" data-value="all">全部</button>
+          <button type="button" class="pill" data-value="國內">國內（台灣）</button>
+          <button type="button" class="pill" data-value="國外">國外（國際）</button>
+        </div>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label">專業領域</span>
+        <div class="pills" id="catPills">
+          <button type="button" class="pill active" data-value="all">全部</button>
+          <button type="button" class="pill" data-value="輔具">輔具</button>
+          <button type="button" class="pill" data-value="長照">長照</button>
+          <button type="button" class="pill" data-value="遠距醫療">遠距醫療</button>
+          <button type="button" class="pill" data-value="智慧醫療">智慧醫療</button>
+        </div>
+      </div>
+      <div class="filter-controls">
+        <div>
+          <label for="keyword">搜尋</label>
+          <input type="search" id="keyword" placeholder="搜尋展覽名稱、城市或國家…" />
+        </div>
+        <div>
+          <label for="yearFilter">年份</label>
+          <select id="yearFilter">
+            <option value="all">全部年份（近二年）</option>
+            <option value="2026">2026（今年）</option>
+            <option value="2027">2027（明年）</option>
+            <option value="2025">2025</option>
+          </select>
+        </div>
+        <div>
+          <label for="countryFilter">國家</label>
+          <select id="countryFilter">
+            <option value="all">全部國家</option>
+            <option value="台灣">台灣</option>
+            <option value="日本">日本</option>
+            <option value="美國">美國</option>
+            <option value="德國">德國</option>
+            <option value="中國">中國</option>
+            <option value="阿聯酋">阿聯酋</option>
+          </select>
+        </div>
+        <button type="button" class="btn-reset" id="resetBtn">重設篩選條件</button>
+      </div>
+    </section>
+
+    <div class="stats-bar">
+      <span>共找到 <strong id="visibleCount">0</strong> 場符合條件的展覽
+        <span id="oldNewStats"></span>
+      </span>
+      <span>涵蓋 2026／2027 國內外重點展會</span>
+    </div>
+
+    <section id="list" class="grid" aria-live="polite">
+      <div class="loading">載入展覽資料中…</div>
+    </section>
+  </main>
+
+  <footer>
+    資料來自公開展會官網整理，僅供參考。· 由 GitHub Actions 每週自動檢查更新 ·
+    部署說明見 SETUP-GITHUB-ACTIONS.md
+  </footer>
+
+  <script>
+    let exhibitions = [];
+    let region = "all";
+    let category = "all";
+
+    function isDomestic(e) { return e.country === "台灣"; }
+    function infoType(e) { return e.year >= 2027 ? "新資訊" : "舊資訊"; }
+
+    function formatDateRange(start, end) {
+      if (!start) return "";
+      const f = (s) => { const [y,m,d] = s.split("-"); return y + "-" + m + "-" + d; };
+      if (end && end !== start) return f(start) + " ~ " + f(end);
+      return f(start);
+    }
+
+    function render(list) {
+      const el = document.getElementById("list");
+      const oldCnt = list.filter(e => infoType(e) === "舊資訊").length;
+      const newCnt = list.filter(e => infoType(e) === "新資訊").length;
+      document.getElementById("visibleCount").textContent = list.length;
+      document.getElementById("oldNewStats").textContent =
+        list.length ? "（舊資訊 " + oldCnt + " 場、新資訊 " + newCnt + " 場）" : "";
+
+      if (!list.length) {
+        el.innerHTML = '<div class="empty">沒有符合條件的展覽，請調整篩選條件。</div>';
+        return;
+      }
+
+      list = list.slice().sort((a, b) => (a.start || "").localeCompare(b.start || ""));
+
+      el.innerHTML = list.map(function(e) {
+        var domestic = isDomestic(e);
+        var itype = infoType(e);
+        var cats = (e.categories || []).map(function(c) {
+          return '<span class="cat cat-' + c + '">#' + c + '</span>';
+        }).join("");
+        return (
+          '<article class="card">' +
+            '<div class="card-tags">' +
+              '<span class="tag ' + (domestic ? "tag-region-tw" : "tag-region-int") + '">' + (domestic ? "國內" : "國外") + '</span>' +
+              '<span class="tag ' + (itype === "新資訊" ? "tag-new" : "tag-old") + '">' + e.year + " " + itype + '</span>' +
+              '<span class="tag tag-date">' + formatDateRange(e.start, e.end) + '</span>' +
+            '</div>' +
+            '<h3><a href="' + (e.url || "#") + '" target="_blank" rel="noopener">' + e.name + '</a></h3>' +
+            '<div class="loc">📍 ' + e.country + " " + (e.city || "") + (e.venue ? " · " + e.venue : "") + '</div>' +
+            '<div class="cats">' + cats + '</div>' +
+            '<a class="card-btn" href="' + (e.url || "#") + '" target="_blank" rel="noopener">前往展覽官網 ↗</a>' +
+          '</article>'
+        );
+      }).join("");
+    }
+
+    function applyFilters() {
+      var year = document.getElementById("yearFilter").value;
+      var country = document.getElementById("countryFilter").value;
+      var kw = (document.getElementById("keyword").value || "").trim().toLowerCase();
+
+      var filtered = exhibitions.filter(function(e) {
+        if (region === "國內" && !isDomestic(e)) return false;
+        if (region === "國外" && isDomestic(e)) return false;
+        if (category !== "all" && !(e.categories || []).includes(category)) return false;
+        if (year !== "all" && String(e.year) !== year) return false;
+        if (country !== "all" && e.country !== country) return false;
+        if (kw) {
+          var hay = [e.name, e.nameEn, e.city, e.venue, e.country, e.note, e.organizer]
+            .filter(Boolean).join(" ").toLowerCase();
+          if (hay.indexOf(kw) === -1) return false;
+        }
+        return true;
+      });
+      render(filtered);
+    }
+
+    function bindPills(containerId, setter) {
+      var box = document.getElementById(containerId);
+      box.querySelectorAll(".pill").forEach(function(btn) {
+        btn.addEventListener("click", function() {
+          box.querySelectorAll(".pill").forEach(function(b) { b.classList.remove("active"); });
+          btn.classList.add("active");
+          setter(btn.dataset.value);
+          applyFilters();
+        });
+      });
+    }
+
+    async function loadData() {
+      try {
+        var exRes = await fetch("exhibitions.json?t=" + Date.now());
+        exhibitions = await exRes.json();
+        try {
+          var metaRes = await fetch("meta.json?t=" + Date.now());
+          if (metaRes.ok) {
+            var meta = await metaRes.json();
+            document.getElementById("lastUpdatedBadge").textContent =
+              "系統最後自動更新：" + (meta.lastUpdated || meta.lastUpdatedISO || "—");
+          }
+        } catch (e) {
+          document.getElementById("lastUpdatedBadge").textContent = "系統最後自動更新：—";
+        }
+        applyFilters();
+      } catch (err) {
+        document.getElementById("list").innerHTML =
+          '<div class="empty">無法載入資料，請確認 exhibitions.json 與本頁同目錄。</div>';
+        console.error(err);
+      }
+    }
+
+    bindPills("regionPills", function(v) { region = v; });
+    bindPills("catPills", function(v) { category = v; });
+    document.getElementById("yearFilter").addEventListener("change", applyFilters);
+    document.getElementById("countryFilter").addEventListener("change", applyFilters);
+    document.getElementById("keyword").addEventListener("input", applyFilters);
+    document.getElementById("resetBtn").addEventListener("click", function() {
+      region = "all";
+      category = "all";
+      document.querySelectorAll("#regionPills .pill, #catPills .pill").forEach(function(b) { b.classList.remove("active"); });
+      document.querySelector('#regionPills .pill[data-value="all"]').classList.add("active");
+      document.querySelector('#catPills .pill[data-value="all"]').classList.add("active");
+      document.getElementById("yearFilter").value = "all";
+      document.getElementById("countryFilter").value = "all";
+      document.getElementById("keyword").value = "";
+      applyFilters();
+    });
+
+    loadData();
+  </script>
+</body>
+</html>

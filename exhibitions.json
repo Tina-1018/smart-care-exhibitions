@@ -1,0 +1,484 @@
+[
+  {
+    "id": "atlife-2026",
+    "name": "ATLife 臺灣輔具暨長期照護大展 2026",
+    "nameEn": "ATLife 2026",
+    "start": "2026-05-14",
+    "end": "2026-05-17",
+    "year": 2026,
+    "country": "台灣",
+    "city": "台北",
+    "venue": "台北南港展覽館一館1樓",
+    "categories": [
+      "輔具",
+      "長照",
+      "智慧醫療"
+    ],
+    "organizer": "財團法人臺灣輔具暨長期照護基金會、展昭國際",
+    "url": "https://www.chanchao.com.tw/ATLife/",
+    "note": "長照3.0元年 × 智慧輔具；約210+家、570+攤位"
+  },
+  {
+    "id": "medical-taiwan-2026",
+    "name": "Medical Taiwan 台灣國際醫療暨健康照護展 2026",
+    "nameEn": "Medical Taiwan 2026",
+    "start": "2026-06-25",
+    "end": "2026-06-27",
+    "year": 2026,
+    "country": "台灣",
+    "city": "台北",
+    "venue": "台北世貿一館",
+    "categories": [
+      "智慧醫療",
+      "輔具",
+      "長照"
+    ],
+    "organizer": "外貿協會 TAITRA",
+    "url": "https://www.medicaltaiwan.com.tw/",
+    "note": "創新長照、智慧醫療、醫材廊道"
+  },
+  {
+    "id": "cares-expo-2026",
+    "name": "Cares Expo Taipei 台北國際照顧博覽會 2026",
+    "nameEn": "Cares Expo Taipei 2026",
+    "start": "2026-10-01",
+    "end": "2026-10-03",
+    "year": 2026,
+    "country": "台灣",
+    "city": "台北",
+    "venue": "台北南港展覽館一館4樓",
+    "categories": [
+      "長照",
+      "輔具",
+      "遠距醫療"
+    ],
+    "organizer": "侒可傳媒（創新照顧）",
+    "url": "https://www.caresexpo.com/",
+    "note": "第七屆；照顧進化論、長照3.0"
+  },
+  {
+    "id": "healthcare-plus-2026",
+    "name": "台灣醫療科技展 Healthcare+ Expo Taiwan 2026",
+    "nameEn": "Healthcare+ Expo Taiwan 2026",
+    "start": "2026-12-03",
+    "end": "2026-12-06",
+    "year": 2026,
+    "country": "台灣",
+    "city": "台北",
+    "venue": "台北南港展覽館一館（1F+4F）",
+    "categories": [
+      "智慧醫療",
+      "遠距醫療",
+      "長照"
+    ],
+    "organizer": "生策會／生策中心等",
+    "url": "https://expo.taiwan-healthcare.org/",
+    "note": "第10屆；智慧醫療、精準醫療、在宅／遠距照護"
+  },
+  {
+    "id": "barrier-free-osaka-2026",
+    "name": "バリアフリー／慢性期医療展／看護未来展 2026 大阪",
+    "nameEn": "Barrier-Free & Chronic Care Expo Osaka 2026",
+    "start": "2026-04-15",
+    "end": "2026-04-17",
+    "year": 2026,
+    "country": "日本",
+    "city": "大阪",
+    "venue": "インテックス大阪",
+    "categories": [
+      "輔具",
+      "長照",
+      "智慧醫療"
+    ],
+    "organizer": "関連主催",
+    "url": "https://www.barrierfree.gr.jp/",
+    "note": "無障礙、慢性期醫療、看護未來展"
+  },
+  {
+    "id": "medical-japan-tokyo-2026",
+    "name": "Medical Japan 東京 2026",
+    "nameEn": "Medical Japan Tokyo 2026",
+    "start": "2026-10-07",
+    "end": "2026-10-09",
+    "year": 2026,
+    "country": "日本",
+    "city": "千葉",
+    "venue": "幕張メッセ",
+    "categories": [
+      "智慧醫療",
+      "長照",
+      "輔具"
+    ],
+    "organizer": "RX Japan",
+    "url": "https://www.medical-jpn.jp/",
+    "note": "醫療・介護・薬局 Week"
+  },
+  {
+    "id": "hcr-2026",
+    "name": "H.C.R. 2026 國際福祉機器展",
+    "nameEn": "H.C.R. 2026",
+    "start": "2026-10-07",
+    "end": "2026-10-09",
+    "year": 2026,
+    "country": "日本",
+    "city": "東京",
+    "venue": "東京ビッグサイト",
+    "categories": [
+      "輔具",
+      "長照"
+    ],
+    "organizer": "全國社會福祉協議會等",
+    "url": "https://www.hcr.or.jp/",
+    "note": "第53回；日本最大福祉機器展之一"
+  },
+  {
+    "id": "caretex-tokyo-2026",
+    "name": "CareTEX 東京【冬】2026",
+    "nameEn": "CareTEX Tokyo Winter 2026",
+    "start": "2026-12-16",
+    "end": "2026-12-18",
+    "year": 2026,
+    "country": "日本",
+    "city": "東京",
+    "venue": "東京ビッグサイト",
+    "categories": [
+      "長照",
+      "輔具",
+      "智慧醫療"
+    ],
+    "organizer": "ブティックス",
+    "url": "https://www.caretex.jp/",
+    "note": "介護用品・施設・解決方案綜合展"
+  },
+  {
+    "id": "rehacare-2026",
+    "name": "REHACARE 2026",
+    "nameEn": "REHACARE International 2026",
+    "start": "2026-09-23",
+    "end": "2026-09-26",
+    "year": 2026,
+    "country": "德國",
+    "city": "杜塞道夫",
+    "venue": "Messe Düsseldorf",
+    "categories": [
+      "輔具",
+      "長照"
+    ],
+    "organizer": "Messe Düsseldorf",
+    "url": "https://www.rehacare.com/",
+    "note": "全球指標復健／輔具／照護展"
+  },
+  {
+    "id": "medica-2026",
+    "name": "MEDICA 2026",
+    "nameEn": "MEDICA 2026",
+    "start": "2026-11-16",
+    "end": "2026-11-19",
+    "year": 2026,
+    "country": "德國",
+    "city": "杜塞道夫",
+    "venue": "Messe Düsseldorf",
+    "categories": [
+      "智慧醫療",
+      "遠距醫療"
+    ],
+    "organizer": "Messe Düsseldorf",
+    "url": "https://www.medica.de/",
+    "note": "全球最大醫療技術展之一"
+  },
+  {
+    "id": "himss-2026",
+    "name": "HIMSS Global Health Conference 2026",
+    "nameEn": "HIMSS 2026",
+    "start": "2026-03-09",
+    "end": "2026-03-12",
+    "year": 2026,
+    "country": "美國",
+    "city": "拉斯維加斯",
+    "venue": "Venetian Convention & Expo Center",
+    "categories": [
+      "智慧醫療",
+      "遠距醫療"
+    ],
+    "organizer": "HIMSS",
+    "url": "https://www.himss.org/",
+    "note": "全球健康資訊與數位醫療指標盛會"
+  },
+  {
+    "id": "medtech-world-europe-2026",
+    "name": "MedTech World Europe 2026",
+    "nameEn": "MedTech World Europe 2026",
+    "start": "2026-11-11",
+    "end": "2026-11-13",
+    "year": 2026,
+    "country": "德國",
+    "city": "瓦萊塔",
+    "venue": "Mediterranean Conference Centre, Valletta",
+    "categories": [
+      "智慧醫療",
+      "遠距醫療"
+    ],
+    "organizer": "MedTech World",
+    "url": "https://www.medtechworld.com/",
+    "note": "歐洲醫材／數位健康創新盛會（會場在馬爾他）"
+  },
+  {
+    "id": "atlife-2027",
+    "name": "ATLife 臺灣輔具暨長期照護大展 2027",
+    "nameEn": "ATLife 2027",
+    "start": "2027-05-13",
+    "end": "2027-05-16",
+    "year": 2027,
+    "country": "台灣",
+    "city": "台北",
+    "venue": "台北南港展覽館一館1樓",
+    "categories": [
+      "輔具",
+      "長照",
+      "智慧醫療"
+    ],
+    "organizer": "財團法人臺灣輔具暨長期照護基金會、展昭國際",
+    "url": "https://www.chanchao.com.tw/ATLife/",
+    "note": "持續徵展；智慧科技輔具與租賃政策"
+  },
+  {
+    "id": "medical-taiwan-2027",
+    "name": "Medical Taiwan 台灣國際醫療暨健康照護展 2027",
+    "nameEn": "Medical Taiwan 2027",
+    "start": "2027-07-08",
+    "end": "2027-07-10",
+    "year": 2027,
+    "country": "台灣",
+    "city": "台北",
+    "venue": "台北南港展覽館一館",
+    "categories": [
+      "智慧醫療",
+      "輔具",
+      "長照"
+    ],
+    "organizer": "外貿協會 TAITRA",
+    "url": "https://www.medicaltaiwan.com.tw/",
+    "note": "創新醫材、智慧醫療、全齡照護；約310家／500攤"
+  },
+  {
+    "id": "senior-health-2027",
+    "name": "2027 高齡健康產業博覽會",
+    "nameEn": "Senior Health Industry Expo 2027",
+    "start": "2027-08-06",
+    "end": "2027-08-08",
+    "year": 2027,
+    "country": "台灣",
+    "city": "台北",
+    "venue": "台北世貿一館",
+    "categories": [
+      "長照",
+      "智慧醫療"
+    ],
+    "organizer": "生策會／生策中心等",
+    "url": "https://www.taiwan-healthcare.org/hats/",
+    "note": "第4屆；長壽經濟、高齡健康"
+  },
+  {
+    "id": "cares-expo-2027",
+    "name": "Cares Expo Taipei 台北國際照顧博覽會 2027",
+    "nameEn": "Cares Expo Taipei 2027",
+    "start": "2027-09-30",
+    "end": "2027-10-02",
+    "year": 2027,
+    "country": "台灣",
+    "city": "台北",
+    "venue": "台北南港展覽館一館",
+    "categories": [
+      "長照",
+      "輔具",
+      "遠距醫療"
+    ],
+    "organizer": "侒可傳媒（創新照顧）",
+    "url": "https://www.caresexpo.com/",
+    "note": "照顧科技、居家與社區長照"
+  },
+  {
+    "id": "care-show-japan-2027",
+    "name": "Care Show Japan 2027",
+    "nameEn": "Care Show Japan 2027",
+    "start": "2027-03-17",
+    "end": "2027-03-19",
+    "year": 2027,
+    "country": "日本",
+    "city": "東京",
+    "venue": "東京ビッグサイト",
+    "categories": [
+      "長照",
+      "輔具",
+      "智慧醫療"
+    ],
+    "organizer": "Informa Markets Japan",
+    "url": "https://www.careshow.jp/",
+    "note": "介護・醫療・ヘルスケア B2B 展"
+  },
+  {
+    "id": "medical-japan-tokyo-2027",
+    "name": "Medical Japan 東京 2027",
+    "nameEn": "Medical Japan Tokyo 2027",
+    "start": "2027-05-26",
+    "end": "2027-05-28",
+    "year": 2027,
+    "country": "日本",
+    "city": "東京",
+    "venue": "東京ビッグサイト",
+    "categories": [
+      "智慧醫療",
+      "長照",
+      "輔具"
+    ],
+    "organizer": "RX Japan",
+    "url": "https://www.medical-jpn.jp/",
+    "note": "第10回；會期改至5月"
+  },
+  {
+    "id": "medical-japan-osaka-2027",
+    "name": "Medical Japan 大阪 2027",
+    "nameEn": "Medical Japan Osaka 2027",
+    "start": "2027-09-29",
+    "end": "2027-10-01",
+    "year": 2027,
+    "country": "日本",
+    "city": "大阪",
+    "venue": "インテックス大阪",
+    "categories": [
+      "智慧醫療",
+      "長照",
+      "輔具"
+    ],
+    "organizer": "RX Japan",
+    "url": "https://www.medical-jpn.jp/",
+    "note": "大阪展；醫療／介護綜合展"
+  },
+  {
+    "id": "himss-2027",
+    "name": "HIMSS Global Health Conference 2027",
+    "nameEn": "HIMSS 2027",
+    "start": "2027-04-05",
+    "end": "2027-04-08",
+    "year": 2027,
+    "country": "美國",
+    "city": "芝加哥",
+    "venue": "McCormick Place",
+    "categories": [
+      "智慧醫療",
+      "遠距醫療"
+    ],
+    "organizer": "HIMSS",
+    "url": "https://www.himss.org/",
+    "note": "預估24,000+人；4/5 Preconference"
+  },
+  {
+    "id": "rehacare-2027",
+    "name": "REHACARE 2027",
+    "nameEn": "REHACARE International 2027",
+    "start": "2027-09-15",
+    "end": "2027-09-18",
+    "year": 2027,
+    "country": "德國",
+    "city": "杜塞道夫",
+    "venue": "Messe Düsseldorf",
+    "categories": [
+      "輔具",
+      "長照"
+    ],
+    "organizer": "Messe Düsseldorf",
+    "url": "https://www.rehacare.com/",
+    "note": "復健、預防、融合與照護"
+  },
+  {
+    "id": "medica-2027",
+    "name": "MEDICA 2027",
+    "nameEn": "MEDICA 2027",
+    "start": "2027-11-15",
+    "end": "2027-11-18",
+    "year": 2027,
+    "country": "德國",
+    "city": "杜塞道夫",
+    "venue": "Messe Düsseldorf",
+    "categories": [
+      "智慧醫療",
+      "遠距醫療"
+    ],
+    "organizer": "Messe Düsseldorf",
+    "url": "https://www.medica.de/",
+    "note": "2027年11月15–18日"
+  },
+  {
+    "id": "whx-dubai-2027",
+    "name": "WHX Dubai 2027（原 Arab Health）",
+    "nameEn": "WHX Dubai 2027",
+    "start": "2027-01-25",
+    "end": "2027-01-28",
+    "year": 2027,
+    "country": "阿聯酋",
+    "city": "杜拜",
+    "venue": "Dubai World Trade Centre / Expo City",
+    "categories": [
+      "智慧醫療",
+      "遠距醫療",
+      "輔具"
+    ],
+    "organizer": "Informa Markets",
+    "url": "https://www.worldhealthexpo.com/",
+    "note": "中東最大醫療展；country 欄位用「美國」以外時會落在國外。改為方便篩選：標國外即可"
+  },
+  {
+    "id": "shanghai-aid-2027",
+    "name": "上海老博會（國際養老輔具及康復醫療展）2027",
+    "nameEn": "Shanghai AID 2027",
+    "start": "2027-06-10",
+    "end": "2027-06-12",
+    "year": 2027,
+    "country": "中國",
+    "city": "上海",
+    "venue": "上海新國際博覽中心",
+    "categories": [
+      "輔具",
+      "長照"
+    ],
+    "organizer": "相關主辦",
+    "url": "https://www.aid.org.cn/",
+    "note": "中國重要福祉／養老輔具展"
+  },
+  {
+    "id": "ces-digital-health-2027",
+    "name": "CES Digital Health Summit 2027",
+    "nameEn": "CES Digital Health 2027",
+    "start": "2027-01-06",
+    "end": "2027-01-09",
+    "year": 2027,
+    "country": "美國",
+    "city": "拉斯維加斯",
+    "venue": "Las Vegas Convention Center",
+    "categories": [
+      "智慧醫療",
+      "遠距醫療"
+    ],
+    "organizer": "CTA",
+    "url": "https://www.ces.tech/",
+    "note": "消費電子展數位健康主題區"
+  },
+  {
+    "id": "a4m-longevity-2026",
+    "name": "A4M Longevity Fest 2026",
+    "nameEn": "A4M Longevity Fest 2026",
+    "start": "2026-12-10",
+    "end": "2026-12-13",
+    "year": 2026,
+    "country": "美國",
+    "city": "拉斯維加斯",
+    "venue": "Las Vegas",
+    "categories": [
+      "長照",
+      "智慧醫療"
+    ],
+    "organizer": "A4M",
+    "url": "https://www.a4m.com/",
+    "note": "長壽醫學與抗老化臨床大會"
+  }
+]
