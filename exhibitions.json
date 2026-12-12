@@ -1,21 +1,6 @@
 
 [
   {
-    "id": "healthcare-plus-2026",
-    "name": "台灣醫療科技展 Healthcare+ Expo Taiwan 2026",
-    "nameEn": "Healthcare+ Expo Taiwan 2026",
-    "start": "2026-12-03",
-    "end": "2026-12-06",
-    "year": 2026,
-    "country": "台灣",
-    "city": "台北",
-    "venue": "台北南港展覽館一館（1F+4F）",
-    "categories": ["智慧醫療", "遠距醫療", "長照"],
-    "organizer": "生策會／生策中心等",
-    "url": "https://expo.taiwan-healthcare.org/",
-    "note": "第10屆；智慧醫療、精準醫療、在宅／遠距照護"
-  },
-  {
     "id": "caretex-tokyo-2026",
     "name": "CareTEX 東京【冬】2026",
     "nameEn": "CareTEX Tokyo Winter 2026",
