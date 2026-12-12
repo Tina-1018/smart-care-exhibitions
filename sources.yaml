@@ -1,6 +1,7 @@
+
 # 展覽來源設定（GitHub Actions 會依此檢查更新）
 # 新增展覽時：先手動加入 exhibitions.json，再在此加上對應來源方便日後自動校對日期
-# 注意：部分官網有反爬（403），Actions 跑在雲端 IP 時可能失敗，屬正常現象
+# 注意：部分官網有反爬（403），Actions 跑在雲端 IP 時可能失敗
 
 sources:
   - id: atlife
@@ -8,53 +9,82 @@ sources:
     country: 台灣
     categories: [輔具, 長照, 智慧醫療]
     url: https://www.chanchao.com.tw/ATLife/
-    date_hints: ["2027/5/13", "2027-05-13", "5/13", "5月13"]
+    date_hints:
+      - "2027/5/13"
+      - "2027-05-13"
+      - "5/13"
+      - "5月13"
 
   - id: healthcare-plus
     name: 台灣醫療科技展 Healthcare+ Expo
     country: 台灣
     categories: [智慧醫療, 遠距醫療, 長照]
     url: https://expo.taiwan-healthcare.org/en/
-    date_hints: ["2026.12.03", "2026-12-03", "December 2026"]
+    date_hints:
+      - "2026.12.03"
+      - "2026-12-03"
+      - "December 2026"
 
   - id: medical-taiwan
     name: Medical Taiwan 台灣國際醫療暨健康照護展
     country: 台灣
     categories: [智慧醫療, 輔具, 長照]
     url: https://www.medicaltaiwan.com.tw/
-    date_hints: ["2027.07.08", "2027-07-08", "2027/07/08"]
+    date_hints:
+      - "2027.07.08"
+      - "2027-07-08"
+      - "2027/07/08"
 
   - id: senior-health
     name: 高齡健康產業博覽會
     country: 台灣
     categories: [長照, 智慧醫療]
     url: https://www.taiwan-healthcare.org/hats/zh/exhibit.php
-    date_hints: ["2027.08.06", "2027-08-06", "08.06"]
+    date_hints:
+      - "2027.08.06"
+      - "2027.08.08"
+      - "2027-08-06"
+      - "2027-08-08"
+      - "08.06"
 
   - id: rehacare
     name: REHACARE
     country: 德國
     categories: [輔具, 長照]
-    url: https://www.rehacare.com/
-    date_hints: ["15–18 September 2027", "15-18 September 2027", "2027-09-15", "September 2027"]
+    url: https://www.rehacare.com/en/At_a_glance
+    date_hints:
+      - "15-18 September 2027"
+      - "15–18 September 2027"
+      - "2027-09-15"
+      - "September 2027"
 
   - id: medica
     name: MEDICA
     country: 德國
     categories: [智慧醫療, 遠距醫療]
     url: https://www.medica-tradefair.com/
-    date_hints: ["15-18 November 2027", "November 15 - 18, 2027", "2027-11-15"]
+    date_hints:
+      - "15-18 November 2027"
+      - "November 15 - 18, 2027"
+      - "2027-11-15"
 
   - id: himss
     name: HIMSS Global Health Conference
     country: 美國
     categories: [智慧醫療, 遠距醫療]
-    url: https://www.himss.org/global-conference
-    date_hints: ["April 5-8, 2027", "2027-04-05", "April 2027"]
+    url: https://www.himss.org/news-center/registration-opens-for-the-2027-himss-global-health-conference-and-exhibition/
+    date_hints:
+      - "April 5-8, 2027"
+      - "April 5-8"
+      - "2027-04-05"
+      - "April 2027"
 
   - id: medical-japan
     name: Medical Japan
     country: 日本
     categories: [智慧醫療, 長照, 輔具]
     url: https://www.medical-jpn.jp/
-    date_hints: ["2027年5月26日", "May 26", "2027-05-26"]
+    date_hints:
+      - "2027年5月26日"
+      - "May 26"
+      - "2027-05-26"
