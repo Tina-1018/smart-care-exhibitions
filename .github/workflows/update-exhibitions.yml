@@ -36,6 +36,7 @@ jobs:
           python - <<'PY'
           import json
           from datetime import datetime, timezone, timedelta
+
           tz = timezone(timedelta(hours=8))
           now = datetime.now(tz)
           meta = {
@@ -46,13 +47,14 @@ jobs:
           }
           with open("meta.json", "w", encoding="utf-8") as f:
               json.dump(meta, f, ensure_ascii=False, indent=2)
-              f.write("\\n")
+              f.write("\n")
           PY
 
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          touch exhibitions.json update-report.md meta.json
           git add exhibitions.json update-report.md meta.json
           if git diff --cached --quiet; then
             echo "No changes to commit."
