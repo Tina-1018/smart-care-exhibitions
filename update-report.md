@@ -1,7 +1,7 @@
 # Exhibition update report
 
-- Run at (TPE): `2026-12-14 15:31`
-- Run at (UTC): `2026-12-14 07:31`
+- Run at (TPE): `2026-12-14 15:34`
+- Run at (UTC): `2026-12-14 07:34`
 - Current records: **15**
 
 ## Source checks
@@ -53,11 +53,6 @@
 - Known date hints matched: 2027年5月26日, 2027-05-26
 
 ## Summary
-
-已自動更新展期：
-- Medical Taiwan 台灣國際醫療暨健康照護展 2027: 2027-07-08～2027-07-10 → 2027-11-15～2027-11-18
-- Medical Japan 東京 2027: 2027-05-26～2027-05-28 → 2027-11-15～2027-11-18
-- Medical Japan 大阪 2027: 2027-09-29～2027-10-01 → 2027-11-15～2027-11-18
 
 需要留意：
 - Medical Taiwan 台灣國際醫療暨健康照護展: 未匹配到預期日期提示，建議人工檢查
