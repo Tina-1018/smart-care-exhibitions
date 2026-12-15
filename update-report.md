@@ -1,7 +1,7 @@
 # Exhibition update report
 
-- Run at (TPE): `2026-12-14 15:34`
-- Run at (UTC): `2026-12-14 07:34`
+- Run at (TPE): `2026-12-15 09:14`
+- Run at (UTC): `2026-12-15 01:14`
 - Current records: **15**
 
 ## Source checks
@@ -15,7 +15,7 @@
 ### 台灣醫療科技展 Healthcare+ Expo
 - URL: https://expo.taiwan-healthcare.org/en/
 - Status: ok
-- Sample dates found: 2026-12-04, 2026-12-01
+- Sample dates found: 2026-12-15, 2026-12-04
 - Known date hints matched: December 2026
 
 ### Medical Taiwan 台灣國際醫療暨健康照護展
