@@ -1,7 +1,7 @@
 # Exhibition update report
 
-- Run at (TPE): `2026-12-20 15:17`
-- Run at (UTC): `2026-12-20 07:17`
+- Run at (TPE): `2026-12-20 15:19`
+- Run at (UTC): `2026-12-20 07:19`
 - Current records: **15**
 
 ## Source checks
