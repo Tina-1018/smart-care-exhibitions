@@ -1,7 +1,7 @@
 # Exhibition update report
 
-- Run at (TPE): `2026-12-15 09:14`
-- Run at (UTC): `2026-12-15 01:14`
+- Run at (TPE): `2026-12-20 15:17`
+- Run at (UTC): `2026-12-20 07:17`
 - Current records: **15**
 
 ## Source checks
@@ -14,14 +14,12 @@
 
 ### 台灣醫療科技展 Healthcare+ Expo
 - URL: https://expo.taiwan-healthcare.org/en/
-- Status: ok
-- Sample dates found: 2026-12-15, 2026-12-04
-- Known date hints matched: December 2026
+- Status: **fetch failed**
 
 ### Medical Taiwan 台灣國際醫療暨健康照護展
 - URL: https://www.medicaltaiwan.com.tw/
 - Status: ok
-- Sample dates found: 2026/11/24, 2026/09/30, 2026/08/13, 2026/07/29, 2026/07/21, 2026/06/24, 2026/06/23, 2026/06/22
+- Sample dates found: 2026/12/17, 2026/12/16, 2026/12/15, 2026/11/24, 2026/10/29, 2026/07/21, 2026/06/24, 2026/06/23
 - Known date hints matched: (none) ← 可能改版或日期尚未公布
 
 ### 高齡健康產業博覽會
@@ -55,6 +53,7 @@
 ## Summary
 
 需要留意：
+- 台灣醫療科技展 Healthcare+ Expo: 抓取失敗（保留既有資料）
 - Medical Taiwan 台灣國際醫療暨健康照護展: 未匹配到預期日期提示，建議人工檢查
 - HIMSS Global Health Conference: 抓取失敗（保留既有資料）
 
